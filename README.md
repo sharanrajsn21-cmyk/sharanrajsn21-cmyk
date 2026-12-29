@@ -1,6 +1,6 @@
 # Hi, I'm Sharan
 
-MBA student in International Business and Finance at LPU, with a BA in Economics and History. I turn messy business problems into simple tools, models and research.
+MBA student in International Business and Finance at LPU, with a BA in Economics. I turn messy business problems into simple tools, models and research.
 
 I work on the product and business side: I define the problem, design the logic and build working versions with AI-assisted code.
 
