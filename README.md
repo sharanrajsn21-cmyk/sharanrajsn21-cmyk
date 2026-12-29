@@ -6,7 +6,7 @@ I work on the product and business side: I define the problem, design the logic 
 
 ## Things I built
 
-**[Property Pitch Finder](https://github.com/sharanrajsn21-cmyk/property-pitch-finder)**: helps a real estate salesperson filter projects during a call, compare them, and send a pitch that fits the buyer. [Try it](https://sharanrajsn21-cmyk.github.io/property-pitch-finder/). *HTML, CSS, JavaScript*
+**[Project Intelligence Dashboard](https://github.com/sharanrajsn21-cmyk/property-pitch-finder)**: a knowledge centre where real estate salespeople filter projects, match them to a buyer and copy a ready pitch. [Try it](https://sharanrajsn21-cmyk.github.io/property-pitch-finder/). *React*
 
 **[Brain Bazar](https://github.com/sharanrajsn21-cmyk/brain-bazar)**: a market-themed quiz game for Classes 8 to 12, with solo and multiplayer modes. [Play it](https://brainbazarm.netlify.app/). *HTML, CSS, JavaScript, Firebase*
 
